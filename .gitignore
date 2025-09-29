@@ -1,0 +1,29 @@
+﻿# Dependencias
+/vendor/
+node_modules/
+
+# Config y secretos
+.env
+.env.*
+/includes/database.php
+
+# Archivos del IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs, caches y almacenamiento
+*.log
+/storage/
+cache/
+tmp/
+session/
+debugbar/
+
+# Subidas públicas (si tienes)
+public/img/uploads/
+public/uploads/
+
+# Otros
+composer.phar
